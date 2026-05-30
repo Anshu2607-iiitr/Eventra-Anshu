@@ -2,7 +2,7 @@
   {
     "id": 1,
     "title": "AI Innovation Challenge 2026",
-    "status": "live",
+    "status": "active",
     "startDate": "2026-05-10",
     "endDate": "2026-06-10",
     "participants": 1250,
@@ -51,7 +51,7 @@
   {
     "id": 3,
     "title": "FinTech Innovation Sprint",
-    "status": "completed",
+    "status": "ended",
     "startDate": "2025-12-01",
     "endDate": "2025-12-03",
     "participants": 800,
@@ -75,7 +75,7 @@
   {
     "id": 4,
     "title": "Virtual Reality Hackathon",
-    "status": "live",
+    "status": "active",
     "startDate": "2026-05-01",
     "endDate": "2026-07-01",
     "participants": 500,
@@ -124,7 +124,7 @@
   {
     "id": 6,
     "title": "Blockchain Hackathon",
-    "status": "completed",
+    "status": "ended",
     "startDate": "2025-10-01",
     "endDate": "2025-10-03",
     "participants": 300,
